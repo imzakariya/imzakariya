@@ -1,8 +1,25 @@
-### Hi I'm Zakariya!
-- 🔭 I am a Computational Mathematics Researcher at King Fahd University of Petroleum and Minerals, Dhahran, Saudi Arabia.
-- 🌱 I’m currently pursuing a PhD in Computational Mathematics, Dhahran, Saudi Arabia.
-- 👩🏻‍🎓 Studied Mathematics at the National University of Sciences & Technology, Islamabad, Pakistan.
-- 📫 [Get in Touch](https://www.linkedin.com/in/mzakariya/)<br/>
-<!-- Git Hub stat form https://github.com/anuraghazra/github-readme-stats -->
+# Muhammad Zakariya
 
+Computational mathematics researcher at King Fahd University of Petroleum and Minerals (KFUPM), working on machine learning methods for nonlinear partial differential equations.
 
+## Research interests
+
+- Classical and quantum recurrent neural networks
+- Encoder–decoder LSTM and QLSTM models
+- Physics-informed machine learning
+- Burgers and Buckley–Leverett equations
+- Shock and moving-front forecasting
+- Scientific machine learning and reduced-order modelling
+
+## Current work
+
+I study multi-step forecasting of nonlinear PDEs with shocks and moving fronts using classical LSTM and variational quantum QLSTM encoder–decoder models, including attention, bidirectional encoding and physics-informed training.
+
+## Tools
+
+Python · TensorFlow · Qiskit · NumPy · SciPy · Jupyter
+
+## Links
+
+- Website: https://muhammadzakariya.com/
+- GitHub: https://github.com/imzakariya
